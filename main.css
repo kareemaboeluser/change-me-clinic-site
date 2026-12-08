@@ -4,3 +4,6 @@
 .c-kick{letter-spacing:normal!important}
 .c-kick.c-kick-gold{letter-spacing:normal!important}
 .c-book-k{letter-spacing:normal!important}
+
+/* arabic tracking: no letter-spacing on Arabic text */
+h1,h2,h3,h4{letter-spacing:normal!important}
